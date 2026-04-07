@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-04-01",
+    "sleep_minutes": 475,
+    "sleep_efficiency": 0.91,
+    "hrv_nightly_average": 54,
+    "resting_hr_avg": 55,
+    "steps": 6200,
+    "activity_minutes": 35
+  },
+  {
+    "date": "2026-04-02",
+    "sleep_minutes": 455,
+    "sleep_efficiency": 0.89,
+    "hrv_nightly_average": 53,
+    "resting_hr_avg": 56,
+    "steps": 7100,
+    "activity_minutes": 42
+  },
+  {
+    "date": "2026-04-03",
+    "sleep_minutes": 430,
+    "sleep_efficiency": 0.87,
+    "hrv_nightly_average": 50,
+    "resting_hr_avg": 57,
+    "steps": 8500,
+    "activity_minutes": 55
+  },
+  {
+    "date": "2026-04-04",
+    "sleep_minutes": 405,
+    "sleep_efficiency": 0.84,
+    "hrv_nightly_average": 47,
+    "resting_hr_avg": 59,
+    "steps": 9800,
+    "activity_minutes": 68
+  },
+  {
+    "date": "2026-04-05",
+    "sleep_minutes": 355,
+    "sleep_efficiency": 0.79,
+    "hrv_nightly_average": 43,
+    "resting_hr_avg": 61,
+    "steps": 11200,
+    "activity_minutes": 82
+  },
+  {
+    "date": "2026-04-06",
+    "sleep_minutes": 312,
+    "sleep_efficiency": 0.74,
+    "hrv_nightly_average": 39,
+    "resting_hr_avg": 63,
+    "steps": 12600,
+    "activity_minutes": 95
+  },
+  {
+    "date": "2026-04-07",
+    "sleep_minutes": 366,
+    "sleep_efficiency": 0.81,
+    "hrv_nightly_average": 41,
+    "resting_hr_avg": 62,
+    "steps": 11800,
+    "activity_minutes": 88
+  }
+]
